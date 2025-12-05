@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista zakupów</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- jQuery UI CDN (do drag & drop) -->
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Lista zakupów</h1>
+
+    <input type="text" id="newItem" placeholder="Wpisz produkt">
+    <button id="addBtn">Dodaj produkt</button>
+    <button id="removeLastBtn">Usuń ostatni produkt</button>
+    <button id="prependBtn">Dodaj na początku</button>
+    <button id="appendBtn">Dodaj na końcu</button>
+    <button id="clearBtn">Wyczyść listę</button>
+    <button id="restoreBtn">Przywróć listę</button>
+    <button id="colorEvenBtn">Pokoloruj co drugi element</button>
+    <button id="sortBtn">Sortuj alfabetycznie</button>
+
+    <br><br>
+    <input type="text" id="filterInput" placeholder="Filtruj listę">
+    <button id="filterBtn">Filtruj</button>
+
+    <ul id="shoppingList">
+        <li class="list-group-item">Mleko</li>
+        <li class="list-group-item">Chleb</li>
+        <li class="list-group-item">Masło</li>
+    </ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

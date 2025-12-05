@@ -1,0 +1,10 @@
+.list-group-item {
+    padding: 8px;
+    margin: 2px 0;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.active {
+    background-color: yellow;
+}
